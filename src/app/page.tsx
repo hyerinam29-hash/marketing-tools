@@ -12,6 +12,11 @@ const tools = [
     description: "전환율 개선으로 인한 매출 증가액과 추가 전환수를 실시간으로 계산합니다",
   },
   {
+    name: "수익성 진단 도구",
+    path: "/profitability-analyzer",
+    description: "목표 CPA, LTV, LTV:CAC 비율을 3단계로 계산하여 비즈니스 수익성을 진단합니다",
+  },
+  {
     name: "SEO 분석기",
     path: "/seo-analyzer",
     description: "웹사이트의 SEO 상태를 분석하고 개선 사항을 제안합니다",

@@ -4,6 +4,7 @@ const marketingTools = [
   { name: "홈", path: "/" },
   { name: "캠페인 분석기", path: "/campaign-analyzer" },
   { name: "CRO 계산기", path: "/cro-calculator" },
+  { name: "수익성 진단", path: "/profitability-analyzer" },
   { name: "SEO 분석기", path: "/seo-analyzer" },
   { name: "키워드 생성기", path: "/keyword-generator" },
   { name: "소셜 미디어 스케줄러", path: "/social-scheduler" },
