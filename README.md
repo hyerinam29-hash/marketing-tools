@@ -1,5 +1,20 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+## 환경 변수 설정
+
+AI 기능을 사용하려면 Gemini API 키가 필요합니다.
+
+1. 프로젝트 루트에 `.env.local` 파일을 생성하세요.
+2. 다음 내용을 추가하세요:
+
+```
+GEMINI_API_KEY=your_gemini_api_key_here
+```
+
+3. Google AI Studio (https://aistudio.google.com/app/apikey)에서 API 키를 발급받을 수 있습니다.
+
+**중요**: `.env.local` 파일은 `.gitignore`에 포함되어 있어 Git에 커밋되지 않습니다. API 키는 절대 공개하지 마세요.
+
 ## Getting Started
 
 First, run the development server:

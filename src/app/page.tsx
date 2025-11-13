@@ -1,103 +1,78 @@
-import Image from "next/image";
+import Link from "next/link";
+
+const tools = [
+  {
+    name: "캠페인 분석기",
+    path: "/campaign-analyzer",
+    description: "여러 마케팅 캠페인의 순이익과 ROI를 계산하고 최적의 성과를 파악합니다",
+  },
+  {
+    name: "CRO 계산기",
+    path: "/cro-calculator",
+    description: "전환율 개선으로 인한 매출 증가액과 추가 전환수를 실시간으로 계산합니다",
+  },
+  {
+    name: "SEO 분석기",
+    path: "/seo-analyzer",
+    description: "웹사이트의 SEO 상태를 분석하고 개선 사항을 제안합니다",
+  },
+  {
+    name: "키워드 생성기",
+    path: "/keyword-generator",
+    description: "콘텐츠에 사용할 키워드를 생성하고 분석합니다",
+  },
+  {
+    name: "소셜 미디어 스케줄러",
+    path: "/social-scheduler",
+    description: "소셜 미디어 게시물을 예약하고 관리합니다",
+  },
+  {
+    name: "콘텐츠 아이디어",
+    path: "/content-ideas",
+    description: "새로운 콘텐츠 아이디어를 생성하고 브레인스토밍합니다",
+  },
+  {
+    name: "링크 단축기",
+    path: "/link-shortener",
+    description: "긴 URL을 짧은 링크로 변환하고 추적합니다",
+  },
+  {
+    name: "메타 태그 생성기",
+    path: "/meta-tag-generator",
+    description: "SEO를 위한 메타 태그를 생성합니다",
+  },
+];
 
 export default function Home() {
   return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              src/app/page.tsx
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
-
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
+    <div className="min-h-screen py-12 px-4 sm:px-6 lg:px-8">
+      <div className="max-w-7xl mx-auto">
+        <div className="text-center mb-12">
+          <h1 className="text-4xl font-bold text-gray-900 dark:text-white mb-4">
+            마케팅 도구 모음
+          </h1>
+          <p className="text-xl text-gray-600 dark:text-gray-400">
+            다양한 마케팅 도구를 한 곳에서 사용하세요
+          </p>
         </div>
-      </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
-      </footer>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          {tools.map((tool) => (
+            <Link
+              key={tool.path}
+              href={tool.path}
+              className="bg-white dark:bg-gray-800 rounded-lg shadow-md p-6 hover:shadow-lg transition-shadow border border-gray-200 dark:border-gray-700"
+            >
+              <h2 className="text-xl font-semibold text-gray-900 dark:text-white mb-2">
+                {tool.name}
+              </h2>
+              <p className="text-gray-600 dark:text-gray-400">
+                {tool.description}
+              </p>
+            </Link>
+          ))}
+        </div>
+      </div>
     </div>
   );
 }
